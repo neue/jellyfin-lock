@@ -1,0 +1,15 @@
+---
+name: "Auto Lock"
+guid: "fc9d973a-439e-495e-8770-acea26c09687"
+version: "1.0.0.0"
+targetAbi: "12.2.0.0"
+framework: "net10.0"
+overview: "Locks an item after Identify or an image change."
+description: >
+  Locks an item (the "Lock this item to prevent any changes" setting) as soon as
+  Identify is applied to it or one of its images is uploaded or replaced, so later
+  refreshes stop overwriting your changes.
+category: "Metadata"
+owner: "neuemodern"
+artifacts:
+- "Jellyfin.Plugin.AutoLock.dll"

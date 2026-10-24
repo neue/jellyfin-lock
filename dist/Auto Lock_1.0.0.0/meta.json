@@ -1,0 +1,15 @@
+{
+  "category": "Metadata",
+  "changelog": "",
+  "description": "Locks an item after Identify is applied or its images are changed, so later refreshes stop overwriting it.",
+  "guid": "fc9d973a-439e-495e-8770-acea26c09687",
+  "name": "Auto Lock",
+  "overview": "Locks an item after Identify or an image change.",
+  "owner": "neuemodern",
+  "targetAbi": "12.2.0.0",
+  "timestamp": "2026-10-24T00:00:00Z",
+  "version": "1.0.0.0",
+  "status": "Active",
+  "autoUpdate": false,
+  "imagePath": ""
+}

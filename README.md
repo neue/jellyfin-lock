@@ -10,7 +10,7 @@ so later refreshes stop overwriting the change.
 
 Built for Jellyfin 12.2 (`net10.0`, `Jellyfin.Controller 12.2.0`).
 
-By neuemodern. Source: <https://github.com/neue/jellyfin-lock>
+By neue. Source: <https://github.com/neue/jellyfin-lock>
 
 ## Install
 
